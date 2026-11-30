@@ -42,12 +42,6 @@
     "commits": 2
   },
   {
-    "date": "2026-11-15",
-    "count": 0,
-    "uniques": 0,
-    "commits": 0
-  },
-  {
     "date": "2026-11-16",
     "count": 0,
     "uniques": 0,
@@ -121,6 +115,12 @@
   },
   {
     "date": "2026-11-28",
+    "count": 0,
+    "uniques": 0,
+    "commits": 0
+  },
+  {
+    "date": "2026-11-29",
     "count": 0,
     "uniques": 0,
     "commits": 0
